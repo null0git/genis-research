@@ -2,7 +2,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23841656.svg)](https://doi.org/10.5281/zenodo.23841656)
 
 **Status: research infrastructure complete; experiments have been run
-against the real GeNIS dataset.
+against the real GeNIS dataset.**
 
 ## Research question
 
