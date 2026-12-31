@@ -1,11 +1,7 @@
 # Temporal Context and Cross-Scenario Generalization in Machine-Learning-Based Network Intrusion Detection Using the GeNIS 2025 Dataset
-
-**Status: research infrastructure complete; no experiments have been run
-against the real GeNIS dataset yet.** Every script here has been
-syntax-checked and, where possible without the real dataset, smoke-tested
-against a synthetic sample (see "What has actually been tested" below).
-The manuscript (`paper/manuscript.md`) contains explicit placeholders for
-every number, figure, and table — nothing in it is a fabricated result.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23841656.svg)](https://doi.org/10.5281/zenodo.23841656
+**Status: research infrastructure complete; experiments have been run
+against the real GeNIS dataset.
 
 ## Research question
 
